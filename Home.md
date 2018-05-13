@@ -5,5 +5,37 @@
 [:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-output-code-as-string-/wiki)|
 [NEXT PROJECT  :arrow_forward: ](#)
 ***
+Javascript`s property [_**arguments.callee**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/arguments/callee) is able to refer to the function in which it is called.
+This allows the developer to use it for recursive purposes, as the following example should show:
+
+```javascript
+var myName  = "Incrementis";
+var letters = [];
+
+//Divides the string into letters and saves them into an array
+function Divide(name, position, container)
+{
+	if(position === 0)
+	{
+		container.push(name[0]);
+	}
+	else
+	{
+		//Call of the function "Divide" within "Divide"
+		arguments.callee(name, position-1, container);
+		
+		container.push(name[position]);
+	}
+}
+
+//First Call
+Divide(myName, myName.length-1, letters);
+
+//Outputs: ["I", "n", "c", "r", "e", "m", "e", "n", "t", "i", "s"]
+console.log(letters);
+```
+📕 It seems that it is recommended to avoid using _**arguments.callee**_.
+Explained reasons for this should be found [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode?redirectlocale=en-US&redirectslug=JavaScript%2FStrict_mode), within the item "**Making eval and arguments simpler**" 
+
 
 STILL IN WORK!
