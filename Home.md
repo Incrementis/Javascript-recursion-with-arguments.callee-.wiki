@@ -35,7 +35,18 @@ Divide(myName, myName.length-1, letters);
 console.log(letters);
 ```
 📕 It seems that it is recommended to avoid using _**arguments.callee**_.
-Explained reasons for this should be found [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode?redirectlocale=en-US&redirectslug=JavaScript%2FStrict_mode), within the item "**Making eval and arguments simpler**" 
+Explained reasons for this should be found [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode?redirectlocale=en-US&redirectslug=JavaScript%2FStrict_mode), within the item "**Making eval and arguments simpler**". 
+
+## Content
+
+The user interaction part could look like the content as seen below by starting "**index.html**" in a web browser and interacting with its features.
+
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-recursion-with-arguments.callee-/blob/master/wiki_images/Figure1.gif)
 
 
-STILL IN WORK!
+* The input field expect a number value which should represent the length of the Fibonnacci sequence
+* 🅱️ utton "_CALCULATE_" starts calculating the sequence
+* After pressing "_CALCULATE_" the result should be shown
+
+
+To use the project just download the files and execute "index.html". Note that all files(folder "wiki_images" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
