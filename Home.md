@@ -3,7 +3,7 @@
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
 [:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-output-code-as-string-/wiki)|
-[NEXT PROJECT  :arrow_forward: ](#)
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-stack-trace-with-caller-/wiki)
 ***
 Javascript`s property [_**arguments.callee**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/arguments/callee) is able to refer to the function in which it is called.
 This allows the developer to use it for recursive purposes, as the following example should show:
